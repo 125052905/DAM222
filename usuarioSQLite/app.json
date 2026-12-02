@@ -1,33 +1,33 @@
 {
   "expo": {
-    "name": "repa2",
-    "slug": "repa2",
+    "name": "Gestor Usuarios SQLite",
+    "slug": "practica22-sqlite",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/splash-icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "icon": "./assets/k8b970dsaejg1.jpeg",
+    "scheme": "practica22",
+    "userInterfaceStyle": "automatic",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/k8b970dsaejg1.jpeg",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
+      "backgroundColor": "#1E293B"
     },
     "android": {
+      "package": "com.upq.practica22sqlite",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
+        "foregroundImage": "./assets/k8b970dsaejg1.jpeg",
+        "backgroundColor": "#1E293B"
+      }
     },
     "plugins": [
       "expo-router",
       "expo-sqlite"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8b3e5cb4-bcbb-4c45-be6e-136c89a470e6"
+      }
+    },
+    "owner": "cesar09"
   }
 }
